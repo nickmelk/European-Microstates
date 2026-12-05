@@ -1,6 +1,6 @@
 # European Microstates (HoI4 mod)
 
-![Metadata](thumbnail.png)
+![Thumbnail](thumbnail.png)
 
 The European Microstates adds six new European countries and a special internatinal zone to the game, and allows you to play for any of them or interact with them during the game, as well as make the map more realistic.
 
@@ -21,8 +21,9 @@ The mod also includes new graphical content (leaders, flags) and other improveme
 
 The mod supports the following languages:  
 English  
-French (special thanks to @Creepermanolo)  
-Polish (special thanks to @Iskmati)  
+French (by Creepermanolo)
+https://github.com/Creepermanolo/EMS-french
+Polish (by Iskmati)  
 Russian  
 
 *Feel free to translate it into other languages as well, I will gladly add them to the mod.*
