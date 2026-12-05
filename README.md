@@ -21,8 +21,8 @@ The mod also includes new graphical content (leaders, flags) and other improveme
 
 The mod supports the following languages:  
 English  
-French (by Creepermanolo)
-https://github.com/Creepermanolo/EMS-french
+French (by Creepermanolo)  
+https://github.com/Creepermanolo/EMS-french  
 Polish (by Iskmati)  
 Russian  
 
